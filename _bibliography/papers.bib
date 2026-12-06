@@ -2,6 +2,84 @@
 ---
 
 % 2026
+
+@inproceedings{polat2027efficient,
+  author    = {Polat, Fina and Groth, Paul and Kalo, Jan-Christoph},
+  title     = {Efficient Adaptive Information Extraction for Knowledge Graphs},
+  booktitle = {The Semantic Web: ESWC 2026 Satellite Events},
+  editor    = {Acosta, Maribel and Vidal, Maria-Esther and de Boer, Victor and Lisena, Pasquale and Sabou, Marta and d'Amato, Claudia and Neumaier, Sebastian and Heling, Lars and Schmid, Stefan and Osborne, Francesco},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16976},
+  publisher = {Springer Cham},
+  year      = {2026},
+  url       = {https://indelab.org/assets/papers/demoEfficientAdaptiveIEPolatESWC2026.pdf},
+  note      = {Demo paper, ESWC 2026, Dubrovnik, Croatia},
+}
+
+@inproceedings{compagno2027prototyping,
+  author    = {Compagno, Francesco and Kalo, Jan-Christoph and Groth, Paul},
+  title     = {A Prototyping Environment for Comparing Neuro-symbolic Diagnostic Assistants},
+  booktitle = {The Semantic Web: ESWC 2026 Satellite Events},
+  editor    = {Acosta, Maribel and Vidal, Maria-Esther and de Boer, Victor and Lisena, Pasquale and Sabou, Marta and d'Amato, Claudia and Neumaier, Sebastian and Heling, Lars and Schmid, Stefan and Osborne, Francesco},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16976},
+  publisher = {Springer Cham},
+  year      = {2026},
+  url       = {https://indelab.org/assets/papers/demoPrototypingCompagnoESWC2026.pdf},
+  note      = {Demo paper, ESWC 2026, Dubrovnik, Croatia},
+}
+
+@InProceedings{10.1007/978-3-032-42015-2_3,
+author="Polat, Fina
+and Daza, Daniel
+and Zhang, Pengyu
+and Zaporojets, Klim
+and Groth, Paul",
+editor="Koubarakis, Manolis
+and Vidal, Maria-Esther
+and Polleres, Axel
+and van Erp, Marieke
+and Jim{\'e}nez-Ruiz, Ernesto
+and Seneviratne, Oshani
+and Aroyo, Lora
+and Demartini, Gianluca
+and Alharbi, Reham
+and Barile, Roberto
+and d'Amato, Claudia
+and Tamma, Valentina",
+title="Select, Don't Train: The Benefits of Modular Entity Disambiguation with LLM-Based Selection",
+booktitle="The Semantic Web -- ISWC 2026",
+year="2027",
+publisher="Springer Nature Switzerland",
+address="Cham",
+pages="56--76",
+abstract="Entity Disambiguation (ED) is a key task for constructing and using knowledge graphs. State-of-the-art neural approaches commonly model ED as a single task, although it consists of two distinct subproblems: retrieving candidate entities and selecting the correct one given context. Dual-encoder models optimize for both within a shared embedding space, forcing representations to balance high-recall retrieval with fine-grained selection, and they require trained retrievers, which are costly to maintain as knowledge graphs change. While recent work has begun to combine retrievers with LLM-based selectors, the interplay between the two stages has not been studied systematically. In this paper, we present a systematic comparison of retrieval strategies for candidate generation under a shared LLM-based selection stage, combining sparse retrieval (BM25), Web KB search, and a state-of-the-art trained dense retriever with several open- and closed-source LLMs. We show that, once selection is delegated to a capable LLM, training the retriever provides only modest additional value: a fully training-free BM25 retriever paired with an LLM selector reaches a new state of the art on the ZELDA benchmark, raising inKB micro-F1 from 82.3 to 86.3 (+4); pairing the same LLM with a trained dense retriever reaches 88.5. Decoupling retrieval from selection also exposes a limitation of current ED systems: when the correct entity is missing from retrieved candidates, they are forced to predict an incorrect entity. In contrast, our framework allows for abstention when retrieval failure is detected. In an evaluation setting that rewards correct abstentions, the training-free BM25 + LLM pipeline reaches 90.7 F1.",
+isbn="978-3-032-42015-2",
+arxiv="https://arxiv.org/abs/2608.27470"
+}
+
+@inproceedings{erp_is_2026,
+	address = {Bari, Italy},
+	series = {{CEUR} {Workshop} {Proceedings}},
+	title = {Is it a plant, activity, or medicine? {Constructing} thick knowledge graphs},
+	volume = {4348},
+	issn = {1613-0073},
+	shorttitle = {Is it a plant, activity, or medicine?},
+	url = {https://ceur-ws.org/Vol-4348/#paper81},
+	language = {en},
+	urldate = {2026-12-06},
+	booktitle = {Companion {Proceedings} of the {Industry}, {Doctoral} {Consortium}, {Posters} and {Demos}, and {Optional} {Journal} {Spotlights} {Tracks} at the 24th {International} {Semantic} {Web} {Conference} ({ISWC} 2026)},
+	publisher = {CEUR},
+	author = {Erp, Marieke van and Groth, Paul},
+	editor = {Keet, Maria and Stepanova, Daria and Gentile, Anna Lisa and Hogan, Aidan and Chen, Jiaoyan and Hoehndorf, Robert and Alharbi, Reham and Barile, Roberto and d'Amato, Claudia and Tamma, Valentina},
+	month = oct,
+	year = {2026},
+	pages = {544--550},
+    code = {https://github.com/trifecta-project/idchkg}
+}
+
+
+
 @article{10.1145/3849381,
 author = {Wang, Yichun and Irion, Kristina and Groth, Paul and Harmouch, Hazar},
 title = {Machine Learning Practitioners’ Views on Data Quality in Light of EU Regulatory Requirements: A European Online Survey},
