@@ -14,6 +14,8 @@ _Current_
     * Roles: work package lead, researcher, postdoc, PhD student
 * ASML: KR-DR Lab - Knowledge-based Diagnostic Reasoning (2025-2029)
     * Roles: co-PI, postdoc
+* NWO: DARWIN [Drift Adaptation and Resilience in Digital Twins](https://www.linkedin.com/postsvictoriadegeler_a-long-road-from-idea-conception-to-writing-share-7538622752249778177-nD5h/) (2027 - 2032)
+    * Roles: PI, PhD student, Postdoc
 * NWO: [BridgeMD](https://bridgemd.eu) (2026 - 2028)
     * Roles: PI, postdoc, research software engineer
 * NWO: [Hybrid Intelligence](https://www.hybrid-intelligence-centre.nl/) (2025-2029)
