@@ -3,6 +3,26 @@
 
 % 2026
 
+@article{10.1145/3856323,
+author = {Ma, Chuangtao and Zhang, Zeyu and Khan, Arijit and Schelter, Sebastian and Groth, Paul},
+title = {Cost-Efficient RAG for Entity Matching with LLMs: A Blocking-based Batch Processing Framework},
+year = {2026},
+issue_date = {December 2026},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {4},
+number = {6},
+url = {https://doi.org/10.1145/3856323},
+doi = {10.1145/3856323},
+arxiv = {https://arxiv.org/abs/2602.05708},
+abstract = {Large language models (LLMs) offer a compelling approach to entity matching (EM) in label-scarce settings, yet their matching quality is sensitive to records with ambiguous or sparse attributes due to the absence of external factual grounding. Retrieval-augmented generation (RAG) directly addresses this grounding gap by retrieving and injecting relevant external knowledge. However, naively applying RAG to large-scale EM is expensive due to per-pair retrieval calls over large knowledge graphs (KGs) and the increase in input tokens caused by enriching prompts with retrieved contextual knowledge. To address the above limitation, we introduce a CE-RAG4EM (Cost-Efficient RAG for Entity Matching) framework that reduces overhead through blocking-based batch retrieval and generation. We investigate the benefits of this framework through a systematic analysis of RAG systems for entity matching, focusing on blocking-aware batch optimizations and retrieval granularity. Extensive experiments on nine widely used real-world entity matching benchmark datasets show that CE-RAG4EM under a zero-shot setting achieves comparable or improved matching quality while substantially reducing end-to-end overhead. The results demonstrate that our CE-RAG4EM closes the knowledge grounding gap of the LLM-EM baseline and yields significant improvements in F1 scores on datasets with ambiguous or numerically sparse attributes, while its batch retrieval and inference substantially reduce the overhead and maintain competitive matching quality compared to naive RAG4EM. Our analysis identifies clear performance-overhead trade-offs across blocking-based batch sizes and retrieval granularity, showing how matching quality and computational cost shift with each design choice. These findings offer concrete guidance for building scalable, efficient RAG systems for entity matching that balance accuracy and cost.},
+journal = {Proc. ACM Manag. Data},
+month = dec,
+articleno = {328},
+numpages = {27},
+keywords = {entity matching, retrieval augmentation generation, large language models, knowledge grounding}
+}
+
 @inproceedings{polat2027efficient,
   author    = {Polat, Fina and Groth, Paul and Kalo, Jan-Christoph},
   title     = {Efficient Adaptive Information Extraction for Knowledge Graphs},
@@ -79,21 +99,25 @@ arxiv="https://arxiv.org/abs/2608.27470"
 }
 
 
-
 @article{10.1145/3849381,
 author = {Wang, Yichun and Irion, Kristina and Groth, Paul and Harmouch, Hazar},
 title = {Machine Learning Practitioners’ Views on Data Quality in Light of EU Regulatory Requirements: A European Online Survey},
 year = {2026},
+issue_date = {December 2026},
 publisher = {Association for Computing Machinery},
 address = {New York, NY, USA},
+volume = {18},
+number = {4},
 issn = {1936-1955},
 url = {https://doi.org/10.1145/3849381},
+arxiv = {https://arxiv.org/abs/2602.06594},
 doi = {10.1145/3849381},
 abstract = {Understanding how data quality aligns with regulatory requirements in machine learning (ML) systems presents a critical challenge for practitioners navigating the evolving EU regulatory landscape. To address this, we first propose a practical framework aligning established data quality dimensions with specific EU regulatory requirements. Second, we conducted a comprehensive online survey with over 180 EU-based data practitioners, investigating their approaches, key challenges, and unmet needs when ensuring data quality in ML systems that align with regulatory requirements. Our findings highlight crucial gaps between current practices and regulatory expectations, underscoring practitioners’ need for more integrated data quality tools and better collaboration between technical and legal practitioners. These insights inform recommendations for bridging technical expertise and regulatory compliance, ultimately fostering responsible and trustworthy ML deployments.},
-note = {Just Accepted},
 journal = {J. Data and Information Quality},
-month = nov,
-keywords = {Data Quality, Machine Learning, Regulatory Requirements, Compliance, AI Act, GDPR, Data Practitioner, European Union}
+month = dec,
+articleno = {13},
+numpages = {27},
+keywords = {Data quality, machine learning, regulatory requirements, compliance, AI Act, GDPR, data practitioner, European Union}
 }
 
 @article{
